@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+h1 {
+    color: #333;
+}
+
+.status p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.controls {
+    margin: 20px auto;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 1.1em;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn.stop {
+    background-color: #dc3545;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}

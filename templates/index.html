@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Intrusion Detection System</title>
+    <script src="https://cdn.socket.io/4.3.2/socket.io.min.js"></script>
+</head>
+<body>
+    <h1>Network Intrusion Detection Alerts</h1>
+    <ul id="alerts"></ul>
+    <div>
+        <button id="startBtn">Start Sniffing</button>
+        <button id="stopBtn">Stop Sniffing</button>
+    </div>
+    <p id="status"></p>
+    <script>
+        const socket = io();
+
+        socket.on('alert', function(data) {
+            const alertsList = document.getElementById('alerts');
+            const newAlert = document.createElement('li');
+            newAlert.textContent = data.message;
+            alertsList.appendChild(newAlert);
+        });
+
+        socket.on('status', function(data) {
+            const status = document.getElementById('status');
+            status.textContent = data.message;
+        });
+
+        document.getElementById('startBtn').onclick = function() {
+            socket.emit('start_sniffing');
+        };
+
+        document.getElementById('stopBtn').onclick = function() {
+            socket.emit('stop_sniffing');
+        };
+    </script>
+</body>
+</html>
