@@ -112,6 +112,3 @@ This project is licensed under the MIT License – see the [LICENSE](LICENSE) fi
 
 ---
 
-If you want, I can **add a flow diagram** to this README showing **how packets flow from capture → detection → alert** so your GitHub page looks professional.
-Do you want me to create that diagram?
-# NIDS
